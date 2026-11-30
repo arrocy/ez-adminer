@@ -1,0 +1,23 @@
+{
+    "name": "arrocy/ez-adminer",
+    "type": "library",
+    "description": "Adminer plugin for arrocy/ez-dashboard ecosystem.",
+    "license": "GPL-2.0-or-later",
+    "autoload": {
+        "psr-4": {
+            "Arrocy\\Adminer\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Arrocy\\Adminer\\AdminerServiceProvider"
+            ]
+        }
+    },
+    "require": {
+        "php": "^8.3",
+        "illuminate/database": "^13.0",
+        "illuminate/support": "^13.0"
+    }
+}
